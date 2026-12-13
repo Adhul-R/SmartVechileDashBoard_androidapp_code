@@ -7,7 +7,7 @@ object AppConfig {
 
     // The server. On your laptop: http://<laptop's Wi-Fi address>:3000
     // Once deployed: https://<your-name>.onrender.com  (no slash at the end)
-    const val SERVER_URL = "http://192.168.1.8:3000"
+    const val SERVER_URL = "https://smartvechiledashboard-server-code.onrender.com"
 
     // Only if the server has an API_KEY set; otherwise leave it empty
     const val API_KEY = ""
